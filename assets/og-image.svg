@@ -10,7 +10,7 @@
     <text x="100" y="220" font-family="DM Sans, Segoe UI, sans-serif" font-size="58" font-weight="700" letter-spacing="4">MORITZ JOERLING</text>
     <text x="100" y="300" font-family="DM Sans, Segoe UI, sans-serif" font-size="38" font-weight="400">Assistant Professor · emlyon business school</text>
     <text x="100" y="380" font-family="DM Sans, Segoe UI, sans-serif" font-size="32" font-weight="400">
-      Human-Technology Interaction · AI Ethics · Consumer Behavior
+      How people create, decide and do research with AI
     </text>
   </g>
   <circle cx="1020" cy="180" r="120" fill="rgba(148, 163, 184, 0.2)" />

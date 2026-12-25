@@ -2,40 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Moritz Joerling | Human-Technology Interaction & AI Ethics</title>
+    <title>Moritz Joerling | How people create, decide and do research with AI</title>
     <meta
       name="description"
-      content="Moritz Joerling is an Assistant Professor at emlyon business school in Paris researching human-centered AI, generative AI teaching, and consumer behavior. Explore publications including the latest IJRM article on GenAI interactions in marketing studies."
-    />
-    <meta
-      name="keywords"
-      content="Moritz Joerling, Paris, human-centered AI research, generative AI teaching, human-AI complementarity, GenAI consumer behavior, GenAI market research, AI ethics, emlyon business school, service robots"
+      content="Moritz Joerling is an Assistant Professor of Marketing at emlyon business school. He studies how people create and decide with AI, and how researchers can use generative AI in their studies."
     />
     <meta name="author" content="Moritz Joerling" />
     <link rel="canonical" href="https://moritz-joerling.com/" />
     <meta name="robots" content="index, follow" />
     <meta property="og:site_name" content="Moritz Joerling" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Moritz Joerling | Human-Technology Interaction & AI Ethics" />
+    <meta property="og:title" content="Moritz Joerling | How people create, decide and do research with AI" />
     <meta
       property="og:description"
-      content="Researching human-centered AI, GenAI-powered market research, generative AI teaching, and consumer behavior. Explore Moritz Joerling's publications, including the latest IJRM article on GenAI interactions in marketing studies."
+      content="Assistant Professor of Marketing at emlyon business school. Current projects, publications, and open tools for using generative AI in research."
     />
     <meta property="og:url" content="https://moritz-joerling.com/" />
-    <meta property="og:image" content="https://moritz-joerling.com/assets/og-image.svg" />
+    <meta property="og:image" content="https://moritz-joerling.com/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portrait of Moritz Joerling next to the sentence: I study how people create, decide and do research with AI." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Moritz Joerling | Human-Technology Interaction & AI Ethics" />
-    <meta
-      name="twitter:description"
-      content="Assistant Professor at emlyon business school in Paris focused on human-centered AI research and publications, including the latest IJRM article on GenAI interactions in marketing studies."
-    />
-    <meta name="twitter:image" content="https://moritz-joerling.com/assets/og-image.svg" />
-    <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -59,10 +51,12 @@
         ],
         "email": "mailto:m.joerling@gmail.com",
         "url": "https://moritz-joerling.com/",
+        "image": "https://moritz-joerling.com/assets/moritz-joerling-portrait.jpg",
         "sameAs": [
           "https://www.linkedin.com/in/mjoerling",
           "https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en",
           "https://github.com/mojoe3987",
+          "https://github.com/QualtriGen",
           "https://emac-cbsig.netlify.app/"
         ],
         "alumniOf": [
@@ -72,301 +66,349 @@
           },
           {
             "@type": "CollegeOrUniversity",
-            "name": "Technical University Dortmund"
+            "name": "TU Dortmund University"
           }
         ],
         "knowsAbout": [
-          "Human-centered AI",
-          "Generative AI in Education",
-          "Human-AI Complementarity",
-          "Consumer Behavior",
-          "AI Ethics",
-          "Service Robotics",
-          "Behavioral Decision Making"
+          "Human-AI interaction",
+          "Generative AI as a research method",
+          "Human-AI complementarity",
+          "Creativity with generative AI",
+          "Consumer behavior",
+          "Research impact on policy",
+          "Service robots"
         ]
       }
     </script>
   </head>
   <body>
-    <header class="site-header">
-      <div class="container">
-        <nav class="site-nav">
-          <a class="logo" href="#top">Moritz Joerling, Ph.D.</a>
-          <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-          <ul class="nav-links">
-            <li><a href="#research">Research</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="opening" id="top">
+      <header class="masthead wrap">
+        <p class="identity">
+          <a href="#top">Moritz Joerling</a>
+          <span>Assistant Professor of Marketing, emlyon business school</span>
+        </p>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#publications">Publications</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#talks">Talks and teaching</a></li>
+            <li><a href="#contact">Work with me</a></li>
           </ul>
         </nav>
-        <div class="hero" id="top">
-          <div class="hero-text">
-            <p class="eyebrow">Assistant Professor · Department of Marketing · emlyon business school</p>
-            <h1>Human-centered AI research</h1>
-            <p class="lead">
-              I am an Assistant Professor at emlyon business school, investigating
-              <span class="highlight">human-technology interaction</span> from a psychological perspective. I study how individuals perceive
-              ethical technology usage and design, how personality traits shape behavior when collaborating with intelligent systems, and how
-              people interact with <span class="highlight">generative AI</span>—from the quality of GenAI-led interviews to ways GenAI can
-              broaden idea diversity in collaborative creativity. My research is motivated by the purpose of contributing to technology
-              development that benefits human beings the most. I earned my Ph.D. in Technology Marketing from RWTH Aachen University in 2020.
-            </p>
-            <p class="hero-sub">
-              I also co-organize the EMAC Consumer Behavior Special Interest Group, curating monthly online seminars and conference sessions that
-              spotlight emerging research in consumer behavior. I live in Paris and love running along the Seine—feel free to connect with me on
-              <a href="https://www.strava.com/athletes/124709225" target="_blank" rel="noopener">Strava</a>.
-            </p>
-            <div class="hero-actions">
-              <a class="btn primary" href="#publications">View publications</a>
-              <a class="btn secondary" href="#contact">Get in touch</a>
-            </div>
-          </div>
-          <div class="hero-media">
-            <figure class="portrait">
-              <img src="assets/moritz-joerling.jpg" alt="Portrait of Moritz Joerling" />
-              <figcaption>Photo © emlyon business school</figcaption>
-            </figure>
-            <aside class="profile-card">
-              <h3>At a Glance</h3>
-              <dl>
-                <dt>Current role</dt>
-                <dd>Assistant Professor of Marketing, emlyon business school</dd>
-                <dt>Expertise</dt>
-                <dd>Human-GenAI interaction, technology adoption, consumer behavior, service robots</dd>
-                <dt>Teaching</dt>
-                <dd>E-Commerce, Research Methods, Marketing Fundamentals (Master level)</dd>
-              </dl>
-              <div class="profile-links">
-                <a href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-                <a href="https://www.linkedin.com/in/mjoerling" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://github.com/mojoe3987" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://emac-cbsig.netlify.app/" target="_blank" rel="noopener">EMAC CBSIG</a>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </div>
-    </header>
+      </header>
 
-    <main>
-      <section class="section alt" id="research">
-        <div class="container">
-          <h2>Research &amp; Publications</h2>
-          <div class="research-grid">
-            <article class="card">
-              <h3>Generative AI as a research topic</h3>
-              <p>
-                I investigate how the design of generative AI systems influences human behavior and decision-making, and how these systems can be crafted to foster trust, collaboration, and better outcomes in human–AI partnerships.
-              </p>
-            </article>
-            <article class="card">
-              <h3>GenAI as a research method</h3>
-              <p>
-                I explore how generative AI can act as an interviewer to study human experiences and social dynamics, offering new ways to gather insights and understand complex interactions between people and intelligent technologies.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Human–AI Collaboration</h3>
-              <p>
-                I study how humans and AI can work together most effectively by leveraging their complementary strengths. My research focuses on designing collaboration processes and systems that enhance mutual understanding, trust, and performance in human–AI partnerships.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Prosocial technology design</h3>
-              <p>
-                I test how prosocial framing, transparency, and human-in-the-loop controls motivate people to disclose data, comply with
-                safeguards, and trust technology solutions that serve the greater good.
-              </p>
-            </article>
-          </div>
-          <div class="publication-header" id="publications">
-            <div>
-              <h3 class="subheading">Publications</h3>
-              <p class="section-intro">
-                Direct links to journal articles and current work on human-centered AI, technology adoption, and human-machine collaboration.
-              </p>
+      <div class="intro">
+        <div class="intro-text">
+          <h1>I study how people create, decide and do research with AI.</h1>
+          <p class="lead">
+            I run experiments on how people work with AI: which AI partners they choose, what happens to their ideas, and when they
+            share their data.
+          </p>
+          <ul class="profiles">
+            <li><a href="#contact">Work with me</a></li>
+            <li><a href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/mjoerling" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <img
+          class="portrait"
+          src="assets/moritz-joerling-portrait.jpg"
+          width="1000"
+          height="1200"
+          alt="Moritz Joerling in a grey sweater with blue flowers, standing in a bright hall"
+        />
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="wrap split about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <div class="prose">
+          <p>
+            I build open tools that let other researchers use generative AI in their own studies. My first papers were about service
+            robots and products that act on their own. What interests me most today is what AI makes possible in research: we can now
+            study questions about human behavior that were out of reach before.
+          </p>
+          <p>
+            I joined emlyon business school in 2021, after a postdoc at IÉSEG School of Management. I earned my Ph.D. at RWTH Aachen
+            University in 2020, with a research stay at the Kellogg School of Management.
+          </p>
+          <p>
+            I live in Paris and love running along the Seine.
+          </p>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <h2 id="projects-title">Current projects</h2>
+
+          <div class="split theme">
+            <h3>Creating and deciding with AI</h3>
+            <div class="entries">
+              <article>
+                <h4>The originality paradox</h4>
+                <p>
+                  People often ask AI to make an idea more original. The idea then looks more original on its own, but across people the
+                  ideas become more alike. We study why this happens and how to keep ideas diverse.
+                </p>
+              </article>
+              <article>
+                <h4>Complementarity neglect</h4>
+                <p>
+                  A good AI partner is right where you are wrong. Yet people tend to choose an AI that makes the same mistakes as they do,
+                  and the team performs worse for it.
+                </p>
+              </article>
+              <article>
+                <h4>Data donation</h4>
+                <p>
+                  Why do people give away their data voluntarily, for example for medical research? Privacy is only part of the answer. They
+                  share when they believe that their own data will make a difference.
+                </p>
+                <p class="note">Best Paper Award, La Londe Conference 2025</p>
+              </article>
             </div>
-            <a class="section-link" href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">
-              Full list on Google Scholar
-            </a>
           </div>
-          <article class="publication-feature">
-            <div class="publication-feature-copy">
-              <p class="publication-badge">Latest publication in IJRM</p>
-              <h3>
-                <a href="https://doi.org/10.1016/j.ijresmar.2025.12.003" target="_blank" rel="noopener">
-                  Integrating GenAI interactions in marketing studies: A methodological guide
-                </a>
-              </h3>
-              <p class="meta">International Journal of Research in Marketing · DOI: 10.1016/j.ijresmar.2025.12.003</p>
-              <p class="authors">Moritz Joerling</p>
-              <p>
-                Presents a practical framework for integrating generative AI interactions into marketing studies, including implementation ideas
-                for search assistants, automated interviews, co-creation tasks, and personalized messaging.
-              </p>
+
+          <div class="split theme">
+            <h3>Studying people with AI</h3>
+            <div class="entries">
+              <article>
+                <h4>QualtriGen</h4>
+                <p>
+                  Open code for adding generative AI to Qualtrics surveys: a search assistant, an automated interviewer, a co-creation tool
+                  and personalized conversations. You do not need programming experience to use it.
+                </p>
+                <p class="note">
+                  <a href="https://github.com/QualtriGen" target="_blank" rel="noopener">Get the code on GitHub</a> or
+                  <a href="https://doi.org/10.1016/j.ijresmar.2025.12.003" target="_blank" rel="noopener">read the guide</a>
+                </p>
+              </article>
+              <article>
+                <h4>Digital twins of consumers</h4>
+                <p>
+                  Can AI models of real people predict what those people would do in situations that we cannot run as an experiment? We
+                  first test the twins where we can check them against human behavior.
+                </p>
+                <p class="note">With colleagues from the Choice Symposium 2026</p>
+              </article>
             </div>
-            <div class="publication-feature-actions">
-              <a class="btn primary" href="https://doi.org/10.1016/j.ijresmar.2025.12.003" target="_blank" rel="noopener">Read article</a>
-              <a class="btn secondary" href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">View profile</a>
-            </div>
-          </article>
-          <div class="publication-list">
-            <article class="publication-card">
-              <p class="publication-tag">2025</p>
-              <h3>
-                <a href="https://doi.org/10.1080/10447318.2025.2462083" target="_blank" rel="noopener">
-                  Student (Mis)Use of Generative AI Tools for University-Related Tasks
-                </a>
-              </h3>
-              <p class="meta">International Journal of Human-Computer Interaction</p>
-              <p class="authors">Leonhard Reiter, Moritz Joerling, Christoph Fuchs, Robert Boehm</p>
-              <p>
-                Extends the Technology Acceptance Model to quantify drivers of responsible AI use in higher education and estimate cheating
-                prevalence in exams.
-              </p>
-            </article>
-            <article class="publication-card">
-              <p class="publication-tag">2024</p>
-              <h3>
-                <a href="https://doi.org/10.1177/20515707241283230" target="_blank" rel="noopener">
-                  A matter of perspective: Technology contributions are assessed differently from manager and consumer perspectives
-                </a>
-              </h3>
-              <p class="meta">Recherche et Applications en Marketing</p>
-              <p class="authors">Amanda P. Yamim, Robert P. Mai, Moritz Joerling</p>
-              <p>
-                Demonstrates how efficiency framing closes the perception gap between managers and consumers when evaluating technology-led
-                innovation.
-              </p>
-            </article>
-            <article class="publication-card">
-              <p class="publication-tag">2023</p>
-              <h3>
-                <a href="https://doi.org/10.1038/s44271-023-00032-x" target="_blank" rel="noopener">
-                  People devalue generative AI&rsquo;s competence but not its advice in addressing societal and personal challenges
-                </a>
-              </h3>
-              <p class="meta">Communications Psychology</p>
-              <p class="authors">Robert Boehm, Moritz Joerling, Leonhard Reiter, Christoph Fuchs</p>
-              <p>
-                Shows that awareness of AI authorship reduces perceived competence without diminishing the willingness to follow AI advice,
-                highlighting nuanced AI aversion.
-              </p>
-            </article>
-            <article class="publication-card">
-              <p class="publication-tag">2023</p>
-              <h3>
-                <a href="https://doi.org/10.1080/1369118X.2022.2050418" target="_blank" rel="noopener">
-                  To disclose or not to disclose?: Factors related to the willingness to disclose information to a COVID-19 tracing app
-                </a>
-              </h3>
-              <p class="meta">Information, Communication &amp; Society</p>
-              <p class="authors">Moritz Joerling, Sarah Eitze, Philipp Schmid, Cornelia Betsch, Jennifer Allen, Robert Boehm</p>
-              <p>
-                Identifies prosocial benefit framing, institutional trust, and perceived ease of use as levers that increase disclosure in
-                tracing apps.
-              </p>
-            </article>
-            <article class="publication-card">
-              <p class="publication-tag">2022</p>
-              <h3>
-                <a href="https://doi.org/10.1108/JOSM-11-2020-0406" target="_blank" rel="noopener">
-                  &ldquo;My colleague is a robot&rdquo;: exploring frontline employees' willingness to work with collaborative service robots
-                </a>
-              </h3>
-              <p class="meta">Journal of Service Management</p>
-              <p class="authors">Stefanie Paluch, Sven Tuzovic, Heiko Holz, Alexander Kies, Moritz Joerling</p>
-              <p>
-                Unpacks employee personas and appraisal processes that drive willingness to collaborate with service robots in frontline roles.
-              </p>
-            </article>
-            <article class="publication-card">
-              <p class="publication-tag">2019</p>
-              <h3>
-                <a href="https://doi.org/10.1177/1094670519842334" target="_blank" rel="noopener">
-                  Service Robots: Drivers of Perceived Responsibility for Service Outcomes
-                </a>
-              </h3>
-              <p class="meta">Journal of Service Research</p>
-              <p class="authors">Moritz Joerling, Robert Boehm, Stefanie Paluch</p>
-              <p>
-                Explores how autonomy and psychological ownership shift responsibility attribution in human-robot service encounters.
-              </p>
-            </article>
           </div>
-          <div class="honors-wrapper">
-            <h3 class="subheading">Honors &amp; Affiliations</h3>
-            <div class="research-honors">
-              <ul class="highlight-list">
-                <li>Best Paper Award · La Londe Consumer Behavior Conference (2025)</li>
-                <li>Finalist, Best Paper Award · Journal of Service Research (2019)</li>
-                <li>4-month research stipend · Kellogg School of Management, DAAD (2019)</li>
-                <li>Publication Prize for Ethical &amp; Social Responsibility Research · RWTH Aachen University (2019)</li>
-                <li>Organizing Committee · EMAC Consumer Behavior Special Interest Group</li>
-              </ul>
+
+          <div class="split theme">
+            <h3>From research to policy</h3>
+            <div class="entries">
+              <article>
+                <h4>When marketing research reaches policy makers</h4>
+                <p>
+                  We follow about 65,000 articles from leading business journals into the policy documents that cite them, and ask what
+                  the cited ones have in common.
+                </p>
+              </article>
+              <article>
+                <h4>Home advantage in policy</h4>
+                <p>
+                  Does it matter where the authors of a study work? We analyze 12 million citations to see whose research governments use.
+                </p>
+              </article>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section alt" id="contact">
-        <div class="container contact-card">
-          <div>
-            <h2>Let’s collaborate</h2>
-            <p>
-              For research collaborations, invited talks, doctoral exchange, teaching conversations, or media requests, feel free to reach out
-              directly. I am always interested in thoughtful collaborations at the intersection of technology, consumer behavior, and society.
-            </p>
-          </div>
-          <div class="contact-details">
-            <a href="mailto:m.joerling@gmail.com" class="contact-email">m.joerling@gmail.com</a>
-            <div class="contact-links">
-              <a href="https://www.linkedin.com/in/mjoerling" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://github.com/mojoe3987" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <section class="wrap publications" id="publications" aria-labelledby="publications-title">
+        <div class="split">
+          <h2 id="publications-title">Publications</h2>
+          <p class="aside">
+            Citations and updates are on
+            <a href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+          </p>
+        </div>
+
+        <ol class="papers">
+          <li class="split">
+            <p class="year">2027</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1016/j.copsyc.2026.102492" target="_blank" rel="noopener">Risks of omission and commission errors when using generative AI in behavioral science research</a>
+              </h3>
+              <p class="cite">Moritz Joerling, Hauke Roggenkamp, Geoff Tomaino. <cite>Current Opinion in Psychology</cite>. Open access, online since November 2026</p>
+              <p>
+                Researchers who use AI can get things wrong, or they can miss things. The misses are harder to notice, and they are the
+                bigger risk in open-ended tasks such as finding ideas or reviewing literature.
+              </p>
             </div>
-          </div>
+          </li>
+          <li class="split">
+            <p class="year">2026</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1016/j.ijresmar.2025.12.003" target="_blank" rel="noopener">Integrating GenAI interactions in marketing studies: A methodological guide</a>
+              </h3>
+              <p class="cite">Moritz Joerling. <cite>International Journal of Research in Marketing</cite>. Open access</p>
+              <p>
+                When AI interactions are worth adding to a study, and how to build them step by step, with four working examples in
+                Qualtrics.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2025</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1080/10447318.2025.2462083" target="_blank" rel="noopener">Student (mis)use of generative AI tools for university-related tasks</a>
+              </h3>
+              <p class="cite">
+                Leonhard Reiter, Moritz Joerling, Christoph Fuchs, Working Group “Artificial Intelligence in Higher Education”, Robert Böhm.
+                <cite>International Journal of Human–Computer Interaction</cite>
+              </p>
+              <p>
+                A survey of 498 students on what drives their use of AI tools, with an estimate of how common unauthorized use in exams is.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2024</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1177/20515707241283230" target="_blank" rel="noopener">A matter of perspective: Technology contributions are assessed differently from manager and consumer perspectives</a>
+              </h3>
+              <p class="cite">Amanda P. Yamim, Robert Mai, Moritz Joerling. <cite>Recherche et Applications en Marketing</cite></p>
+              <p>Managers value technology more than consumers do, because they put more weight on efficiency.</p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2023</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1038/s44271-023-00032-x" target="_blank" rel="noopener">People devalue generative AI’s competence but not its advice in addressing societal and personal challenges</a>
+              </h3>
+              <p class="cite">Robert Böhm, Moritz Joerling, Leonhard Reiter, Christoph Fuchs. <cite>Communications Psychology</cite>. Open access</p>
+              <p>
+                People who know that advice comes from AI see its author as less competent. They are just as willing to follow the advice.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2023</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1080/1369118X.2022.2050418" target="_blank" rel="noopener">To disclose or not to disclose? Factors related to the willingness to disclose information to a COVID-19 tracing app</a>
+              </h3>
+              <p class="cite">
+                Moritz Joerling, Sarah Eitze, Philipp Schmid, Cornelia Betsch, Jennifer Allen, Robert Böhm.
+                <cite>Information, Communication &amp; Society</cite>
+              </p>
+              <p>Many people installed a tracing app but did not report their infection. Two studies look at what makes them willing to.</p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2022</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1108/JOSM-11-2020-0406" target="_blank" rel="noopener">“My colleague is a robot”: Exploring frontline employees’ willingness to work with collaborative service robots</a>
+              </h3>
+              <p class="cite">
+                Stefanie Paluch, Sven Tuzovic, Heiko F. Holz, Alexander Kies, Moritz Joerling. <cite>Journal of Service Management</cite>
+              </p>
+              <p>In 36 interviews, four kinds of employees emerge: supporters, embracers, resisters and saboteurs.</p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2020</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1007/s41464-020-00100-3" target="_blank" rel="noopener">Mechanisms and consequences of anthropomorphizing autonomous products: The role of schema congruity and prior experience</a>
+              </h3>
+              <p class="cite">Moritz Joerling, Robert Böhm, Stefanie Paluch. <cite>Schmalenbach Business Review</cite></p>
+              <p>Human-like design fits autonomous products, and people who have never used one like them more for it.</p>
+            </div>
+          </li>
+          <li class="split">
+            <p class="year">2019</p>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1177/1094670519842334" target="_blank" rel="noopener">Service robots: Drivers of perceived responsibility for service outcomes</a>
+              </h3>
+              <p class="cite">
+                Moritz Joerling, Robert Böhm, Stefanie Paluch. <cite>Journal of Service Research</cite>. Finalist, Best Paper Award
+              </p>
+              <p>When a robot acts on its own, people take less credit for good outcomes but still feel responsible for bad ones.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap talks" id="talks" aria-labelledby="talks-title">
+        <div class="split">
+          <h2 id="talks-title">Talks and teaching</h2>
+          <p class="lead">
+            I give talks and workshops on using generative AI in research, for faculty and Ph.D. students. If you would like one at your
+            school, <a href="mailto:m.joerling@gmail.com">write to me</a>.
+          </p>
+        </div>
+
+        <div class="split theme">
+          <h3>Invited in 2026</h3>
+          <ul class="lines">
+            <li><strong>Grenoble Ecole de Management</strong> Talk and workshop on generative AI in research</li>
+            <li><strong>NEOMA Business School, Rouen</strong> Workshop on generative AI in research</li>
+            <li><strong>Université Jean Moulin Lyon 3</strong> Talk</li>
+            <li><strong>WU Vienna</strong> Talk and workshop on generative AI in research</li>
+            <li><strong>HEC Liège</strong> Workshop on generative AI in research</li>
+            <li><strong>GSERM, University of St. Gallen</strong> Ph.D. course “GenAI Tools in Empirical Research”, with Melanie Clegg</li>
+          </ul>
+        </div>
+
+        <div class="split theme">
+          <h3>Courses at emlyon</h3>
+          <ul class="lines">
+            <li><strong>E-Commerce</strong> Programme Grande Ecole</li>
+            <li><strong>Marketing for Value Creation</strong> MSc</li>
+            <li><strong>Research Methodology</strong> MSc in Luxury Management &amp; Marketing</li>
+            <li><strong>AI in Research</strong> Global DBA</li>
+          </ul>
+        </div>
+
+        <div class="split theme">
+          <h3>Research community</h3>
+          <ul class="lines">
+            <li><strong>Consumer &amp; Technology Dialogue</strong> I host the next edition at emlyon in Lyon, April 22–23, 2027</li>
+            <li>
+              <strong><a href="https://emac-cbsig.netlify.app/" target="_blank" rel="noopener">EMAC Consumer Behavior Special Interest Group</a></strong>
+              Co-organizer of the monthly online seminars, with Ana Valenzuela and Andrea Weihrauch
+            </li>
+            <li><strong>Journal of Consumer Psychology</strong> Editorial Review Board</li>
+          </ul>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-grid">
+    <footer class="contact" id="contact">
+      <div class="wrap split">
+        <h2>Work with me</h2>
         <div>
-          <p>&copy; <span id="year"></span> Moritz Joerling. All rights reserved.</p>
-          <p class="small">
-            Hosting via GitHub Pages · Domain: moritz-joerling.com · Designed with accessibility and responsiveness in mind.
+          <p class="invitation">
+            I am always happy to hear from people who want to work together: researchers with an idea for a joint project, companies with
+            a question about how people use AI, and schools that would like a talk or workshop. Send me a few lines about what you have in
+            mind.
           </p>
-          <p class="small">
-            This site is a static personal profile. It does not use cookies, trackers, or collect personal data.
-          </p>
-        </div>
-        <div class="footer-links">
-          <a href="#top">Back to top</a>
+          <p class="email"><a href="mailto:m.joerling@gmail.com">m.joerling@gmail.com</a></p>
+          <ul class="profiles">
+            <li><a href="https://scholar.google.com/citations?user=WcwShG0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/mjoerling" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/mojoe3987" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+          <p class="legal">© <span id="year">2026</span> Moritz Joerling. Portrait © emlyon business school. This site uses no cookies or trackers.</p>
         </div>
       </div>
     </footer>
 
     <script>
-      const navToggle = document.querySelector(".nav-toggle");
-      const navLinks = document.querySelector(".nav-links");
-      if (navToggle && navLinks) {
-        navToggle.addEventListener("click", () => {
-          const expanded = navToggle.getAttribute("aria-expanded") === "true";
-          navToggle.setAttribute("aria-expanded", String(!expanded));
-          navLinks.classList.toggle("open");
-        });
-        navLinks.querySelectorAll("a").forEach((link) => {
-          link.addEventListener("click", () => {
-            navLinks.classList.remove("open");
-            navToggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
   </body>
